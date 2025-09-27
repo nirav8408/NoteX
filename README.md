@@ -61,16 +61,16 @@ Designed for speed, simplicity, and user-friendliness, NoteX is your **ultimate 
 - **Other Tools:** React Icons, dotenv, CORS
 
 ---
-
 ## 📂 Project Structure
+
 shareable-notes/
 ├─ public/
-│ └─ index.html
+│  └─ index.html
 ├─ src/
-│ ├─ components/
-│ │ ├─ NotesApp.jsx
-│ │ └─ RichTextEditor.jsx
-│ └─ App.jsx
+│  ├─ components/
+│  │  ├─ NotesApp.jsx
+│  │  └─ RichTextEditor.jsx
+│  └─ App.jsx
 ├─ .env
 ├─ package.json
 ├─ server.js
