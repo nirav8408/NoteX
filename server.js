@@ -14,10 +14,10 @@ app.use(express.json());
 const PORT = process.env.PORT || 5000;
 const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta2/models/text-bison-001:generate";
 
-// Serve React build
+// Serve React build (dist folder from Vite)
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-app.use(express.static(path.join(__dirname, "build")));
+app.use(express.static(path.join(__dirname, "dist")));
 
 app.post("/api/summarize", async (req, res) => {
   try {
@@ -55,7 +55,7 @@ app.post("/api/summarize", async (req, res) => {
 
 // Catch-all to serve React frontend
 app.get(/.*/, (req, res) => {
-  res.sendFile(path.join(__dirname, "build", "index.html"));
+  res.sendFile(path.join(__dirname, "dist", "index.html"));
 });
 
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
