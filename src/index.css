@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.glossary-term {
+  background-color: #fff3b0;
+  border-bottom: 1px dashed #f5a623;
+  cursor: help;
+}
