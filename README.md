@@ -1,16 +1,79 @@
-# React + Vite
+# 📝 NoteX – Shareable Notes Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Demo:** [https://notex-37xc.onrender.com](https://notex-37xc.onrender.com)  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Overview
 
-## React Compiler
+**NoteX** is a modern, interactive, and secure notes application built with **React, Vite, Tailwind CSS, and Express**. It allows users to:
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✍️ Create, edit, and delete notes.
+- 🔒 Encrypt notes with a password for security.
+- 📌 Pin important notes for quick access.
+- 🧠 AI-powered summarization of note content.
+- 📝 Grammar check highlighting repeated words.
+- 📚 Glossary highlighting tech terms like *stack*, *queue*, and *algorithm*.
+- 🔍 Search notes in real-time.
 
-## Expanding the ESLint configuration
+Designed for speed, simplicity, and user-friendliness, NoteX is your **ultimate note companion**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🌟 Features
+
+### 1️⃣ Rich Text Editor
+- Bold, italic, underline.
+- Text alignment (left, center, right).
+- Font size adjustments.
+
+### 2️⃣ Note Management
+- Add, edit, delete notes.
+- Pin/unpin notes for quick access.
+- Search functionality.
+
+### 3️⃣ Security
+- AES encryption for notes with a custom password.
+
+### 4️⃣ AI-Powered
+- Summarize notes using Google Gemini AI.
+- Grammar checker to highlight repeated words.
+
+### 5️⃣ Glossary Highlighter
+- Highlights tech terms like:
+  - **stack** – Last In First Out structure
+  - **queue** – First In First Out structure
+  - **algorithm** – Step-by-step solution procedure
+
+### 6️⃣ Dark & Light Theme Ready
+- Stylish UI with Tailwind CSS.
+- Easily customizable themes.
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Express, Node.js
+- **AI Integration:** Google Gemini API
+- **Encryption:** CryptoJS
+- **Deployment:** Render.com
+- **Other Tools:** React Icons, dotenv, CORS
+
+---
+
+## 📂 Project Structure
+shareable-notes/
+├─ public/
+│ └─ index.html
+├─ src/
+│ ├─ components/
+│ │ ├─ NotesApp.jsx
+│ │ └─ RichTextEditor.jsx
+│ └─ App.jsx
+├─ .env
+├─ package.json
+├─ server.js
+├─ vite.config.js
+└─ README.md
+
